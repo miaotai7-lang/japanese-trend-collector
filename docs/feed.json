@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "feedType": "japanese-internet-slang-only",
-  "generatedAt": "2026-11-30T13:14:05+09:00",
+  "generatedAt": "2026-12-01T09:04:51+09:00",
   "sourceDescription": "仅展示有近期流行语调查或专题出处、并人工编写日中英释义的网络用语；不收录新闻高频词或搜索热点。新增候选暂不自动发布，须核对释义。 自动加入新条目仅限事先审校释义且再次匹配近期正式调查的词；机器翻译仍只存待审核队列。",
   "counts": {
     "words": 16,
@@ -30,6 +30,11 @@
       "name": "流行语调查页面读取",
       "status": "fetched",
       "articles": 10
+    },
+    {
+      "name": "调查排名解析",
+      "status": "no_matches",
+      "detail": "https://shibuya-trendresearch.jp/monthlytrendsurvey/4727/"
     },
     {
       "name": "调查排名解析",
@@ -69,8 +74,8 @@
     {
       "name": "有效流行语调查解析",
       "status": "ok",
-      "articles": 3,
-      "rankedWords": 32,
+      "articles": 2,
+      "rankedWords": 20,
       "detail": ""
     },
     {
@@ -142,7 +147,7 @@
     {
       "name": "知识博主RSS:nizi_to_mangetsu",
       "status": "ok",
-      "articles": 12,
+      "articles": 13,
       "candidateMentions": 0
     }
   ],
@@ -186,7 +191,7 @@
       "previous7": 0,
       "docCount": 3,
       "trendCount": 3,
-      "score": 180,
+      "score": 178,
       "surveyRank": 1
     },
     {
@@ -222,7 +227,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 2,
-      "score": 176,
+      "score": 174,
       "surveyRank": 2
     },
     {
@@ -258,7 +263,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 2,
-      "score": 172,
+      "score": 170,
       "surveyRank": 3
     },
     {
@@ -288,7 +293,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 166,
+      "score": 164,
       "surveyRank": 30
     },
     {
@@ -330,7 +335,7 @@
       "previous7": 0,
       "docCount": 3,
       "trendCount": 3,
-      "score": 160,
+      "score": 158,
       "surveyRank": 6
     },
     {
@@ -360,7 +365,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 1,
-      "score": 160,
+      "score": 158,
       "surveyRank": 6
     },
     {
@@ -390,7 +395,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 1,
-      "score": 152,
+      "score": 150,
       "surveyRank": 8
     },
     {
@@ -420,7 +425,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 150,
+      "score": 148,
       "surveyRank": null
     },
     {
@@ -450,7 +455,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 150,
+      "score": 148,
       "surveyRank": null
     },
     {
@@ -486,7 +491,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 1,
-      "score": 138,
+      "score": 136,
       "surveyRank": null
     },
     {
@@ -516,7 +521,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 136,
+      "score": 134,
       "surveyRank": null
     },
     {
@@ -546,7 +551,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 136,
+      "score": 134,
       "surveyRank": null
     },
     {
@@ -576,7 +581,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 124,
+      "score": 122,
       "surveyRank": null
     },
     {
@@ -606,7 +611,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 1,
-      "score": 124,
+      "score": 122,
       "surveyRank": null
     },
     {
@@ -642,7 +647,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 2,
-      "score": 124,
+      "score": 122,
       "surveyRank": null
     },
     {
@@ -672,7 +677,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 80,
+      "score": 78,
       "surveyRank": null
     }
   ],
