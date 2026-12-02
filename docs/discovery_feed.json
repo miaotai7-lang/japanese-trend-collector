@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "feedType": "japanese-slang-discovery-unverified",
-  "generatedAt": "2026-12-01T09:04:51+09:00",
+  "generatedAt": "2026-12-02T18:00:46+09:00",
   "verifiedWordCount": 16,
   "verifiedChangedThisRun": false,
   "verifiedAddedThisRun": [],
@@ -17,9 +17,14 @@
       "kanaSuggestion": "",
       "status": "未核实候选（不可作为准确学习释义）",
       "firstObservedAt": "2026-11-06T12:26:21+09:00",
-      "latestEvidenceDate": "2026-11-05",
-      "sourceCount": 2,
+      "latestEvidenceDate": "2026-12-01",
+      "sourceCount": 3,
       "sources": [
+        {
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84148",
+          "date": "2026-12-01",
+          "origin": "公开社区"
+        },
         {
           "url": "https://www.oricon.co.jp/news/2490887/full/",
           "date": "2026-11-05",

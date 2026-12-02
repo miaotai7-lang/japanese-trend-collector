@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:04:51+09:00",
+  "generatedAt": "2026-12-02T18:00:46+09:00",
   "items": [
     {
       "jp": "NISA貧乏",
@@ -221,10 +221,17 @@
     {
       "jp": "新語・流行語大賞",
       "sources": [
+        "https://news.web.nhk/newsweb/na/nd-20261201de84148",
         "https://www.oricon.co.jp/news/2490887/full/",
         "https://news.yahoo.co.jp/articles/340b70a9480ba02bdb60980e73fcb6b9ec5a5ef2"
       ],
       "evidence": [
+        {
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84148",
+          "date": "2026-12-01",
+          "platform": "hatena_title_trends",
+          "rank": null
+        },
         {
           "url": "https://www.oricon.co.jp/news/2490887/full/",
           "date": "2026-11-05",
@@ -244,8 +251,8 @@
       ],
       "bloggerSources": [],
       "bloggerEvidenceCount": 0,
-      "independentEvidenceCount": 2,
-      "communityEvidenceCount": 2,
+      "independentEvidenceCount": 3,
+      "communityEvidenceCount": 3,
       "quality": {
         "status": "needs_human_review",
         "reviewPriority": 80,
@@ -253,7 +260,7 @@
         "reasons": [
           "流行语调查中的候选；网络语义、实际用法与翻译仍需核验"
         ],
-        "evidenceSources": 2
+        "evidenceSources": 3
       },
       "kanaSuggestion": "",
       "translationStatus": "cached_unverified",

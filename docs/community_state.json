@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "items": [
     {
+      "jp": "新語・流行語大賞",
+      "evidence": [
+        {
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84148",
+          "date": "2026-12-01",
+          "platform": "hatena_title_trends"
+        },
+        {
+          "url": "https://www.oricon.co.jp/news/2490887/full/",
+          "date": "2026-11-05",
+          "platform": "hatena_title_trends"
+        },
+        {
+          "url": "https://news.yahoo.co.jp/articles/340b70a9480ba02bdb60980e73fcb6b9ec5a5ef2",
+          "date": "2026-11-05",
+          "platform": "hatena_title_trends"
+        }
+      ]
+    },
+    {
+      "jp": "りくりゅう",
+      "evidence": [
+        {
+          "url": "https://www.asahi.com/articles/ASVD10FCCVD1UCVL046M.html",
+          "date": "2026-12-01",
+          "platform": "hatena_title_trends"
+        }
+      ]
+    },
+    {
       "jp": "賢いのはクラブ",
       "evidence": [
         {
@@ -47,21 +77,6 @@
         {
           "url": "https://togetter.com/li/2767353",
           "date": "2026-11-06",
-          "platform": "hatena_title_trends"
-        }
-      ]
-    },
-    {
-      "jp": "新語・流行語大賞",
-      "evidence": [
-        {
-          "url": "https://www.oricon.co.jp/news/2490887/full/",
-          "date": "2026-11-05",
-          "platform": "hatena_title_trends"
-        },
-        {
-          "url": "https://news.yahoo.co.jp/articles/340b70a9480ba02bdb60980e73fcb6b9ec5a5ef2",
-          "date": "2026-11-05",
           "platform": "hatena_title_trends"
         }
       ]
