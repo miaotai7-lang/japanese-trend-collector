@@ -25,6 +25,11 @@
       "jp": "りくりゅう",
       "evidence": [
         {
+          "url": "https://www.nikkei.com/article/DGXZQOUD014T00R01C26A2000000/",
+          "date": "2026-12-01",
+          "platform": "hatena_title_trends"
+        },
+        {
           "url": "https://www.asahi.com/articles/ASVD10FCCVD1UCVL046M.html",
           "date": "2026-12-01",
           "platform": "hatena_title_trends"

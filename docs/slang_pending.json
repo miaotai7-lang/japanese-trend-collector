@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:00:46+09:00",
+  "generatedAt": "2026-12-03T22:22:41+09:00",
   "items": [
     {
       "jp": "NISA貧乏",
@@ -48,6 +48,55 @@
         "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
       },
       "draftGeneratedAt": "2026-11-21",
+      "approvedForPublication": false
+    },
+    {
+      "jp": "りくりゅう",
+      "sources": [
+        "https://www.nikkei.com/article/DGXZQOUD014T00R01C26A2000000/",
+        "https://www.asahi.com/articles/ASVD10FCCVD1UCVL046M.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUD014T00R01C26A2000000/",
+          "date": "2026-12-01",
+          "platform": "hatena_title_trends",
+          "rank": null
+        },
+        {
+          "url": "https://www.asahi.com/articles/ASVD10FCCVD1UCVL046M.html",
+          "date": "2026-12-01",
+          "platform": "hatena_title_trends",
+          "rank": null
+        }
+      ],
+      "status": "community_signal_needs_independent_meaning_review",
+      "communitySources": [
+        "hatena_title_trends"
+      ],
+      "bloggerSources": [],
+      "bloggerEvidenceCount": 0,
+      "independentEvidenceCount": 2,
+      "communityEvidenceCount": 2,
+      "quality": {
+        "status": "needs_human_review",
+        "reviewPriority": 80,
+        "priorityMeaning": "仅用于安排审核次序，不是词义或翻译准确率",
+        "reasons": [
+          "流行语调查中的候选；网络语义、实际用法与翻译仍需核验"
+        ],
+        "evidenceSources": 2
+      },
+      "kanaSuggestion": "りくりゅう",
+      "translationStatus": "draft_unverified",
+      "translationDraft": {
+        "zh": "里久流",
+        "en": "Rikuryu",
+        "provider": "MyMemory / machine translation",
+        "verified": false,
+        "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
+      },
+      "draftGeneratedAt": "2026-12-03",
       "approvedForPublication": false
     },
     {

@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
   "feedType": "japanese-slang-discovery-unverified",
-  "generatedAt": "2026-12-02T18:00:46+09:00",
+  "generatedAt": "2026-12-03T22:22:41+09:00",
   "verifiedWordCount": 16,
   "verifiedChangedThisRun": false,
   "verifiedAddedThisRun": [],
   "lastVerifiedChangeAt": null,
-  "candidateCount": 6,
-  "newCandidatesThisRun": [],
+  "candidateCount": 7,
+  "newCandidatesThisRun": [
+    "りくりゅう"
+  ],
   "firstSnapshot": false,
   "notice": "此页仅为自动发现的候选与出处，不保证词义或流行程度，不能直接收入正式学习词典。",
   "items": [
@@ -33,6 +35,27 @@
         {
           "url": "https://news.yahoo.co.jp/articles/340b70a9480ba02bdb60980e73fcb6b9ec5a5ef2",
           "date": "2026-11-05",
+          "origin": "公开社区"
+        }
+      ]
+    },
+    {
+      "id": "2e7b9c9a3aa81ed3b5ea",
+      "jp": "りくりゅう",
+      "kanaSuggestion": "りくりゅう",
+      "status": "未核实候选（不可作为准确学习释义）",
+      "firstObservedAt": "2026-12-03T22:22:41+09:00",
+      "latestEvidenceDate": "2026-12-01",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUD014T00R01C26A2000000/",
+          "date": "2026-12-01",
+          "origin": "公开社区"
+        },
+        {
+          "url": "https://www.asahi.com/articles/ASVD10FCCVD1UCVL046M.html",
+          "date": "2026-12-01",
           "origin": "公开社区"
         }
       ]
