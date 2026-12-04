@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:22:41+09:00",
+  "generatedAt": "2026-12-04T20:32:08+09:00",
   "items": [
     {
       "jp": "NISA貧乏",
@@ -88,7 +88,7 @@
         "evidenceSources": 2
       },
       "kanaSuggestion": "りくりゅう",
-      "translationStatus": "draft_unverified",
+      "translationStatus": "cached_unverified",
       "translationDraft": {
         "zh": "里久流",
         "en": "Rikuryu",
