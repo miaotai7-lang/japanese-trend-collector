@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:21:02+09:00",
+  "generatedAt": "2026-12-06T04:14:43+09:00",
   "items": [
     {
       "jp": "NISA貧乏",
@@ -31,7 +31,7 @@
       "communityEvidenceCount": 2,
       "quality": {
         "status": "needs_human_review",
-        "reviewPriority": 80,
+        "reviewPriority": 67,
         "priorityMeaning": "仅用于安排审核次序，不是词义或翻译准确率",
         "reasons": [
           "流行语调查中的候选；网络语义、实际用法与翻译仍需核验"
@@ -39,7 +39,7 @@
         "evidenceSources": 2
       },
       "kanaSuggestion": "",
-      "translationStatus": "cached_unverified",
+      "translationStatus": "draft_unverified",
       "translationDraft": {
         "zh": "NISA穷人",
         "en": "NISA poor",
@@ -47,7 +47,7 @@
         "verified": false,
         "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
       },
-      "draftGeneratedAt": "2026-11-21",
+      "draftGeneratedAt": "2026-12-06",
       "approvedForPublication": false
     },
     {
@@ -197,7 +197,7 @@
       "communityEvidenceCount": 2,
       "quality": {
         "status": "needs_human_review",
-        "reviewPriority": 80,
+        "reviewPriority": 67,
         "priorityMeaning": "仅用于安排审核次序，不是词义或翻译准确率",
         "reasons": [
           "流行语调查中的候选；网络语义、实际用法与翻译仍需核验"
@@ -205,7 +205,7 @@
         "evidenceSources": 2
       },
       "kanaSuggestion": "",
-      "translationStatus": "cached_unverified",
+      "translationStatus": "draft_unverified",
       "translationDraft": {
         "zh": "兴趣爱好账号",
         "en": "Hobby account",
@@ -213,7 +213,7 @@
         "verified": false,
         "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
       },
-      "draftGeneratedAt": "2026-11-21",
+      "draftGeneratedAt": "2026-12-06",
       "approvedForPublication": false
     },
     {
@@ -261,7 +261,7 @@
         "evidenceSources": 3
       },
       "kanaSuggestion": "",
-      "translationStatus": "cached_unverified",
+      "translationStatus": "draft_unverified",
       "translationDraft": {
         "zh": "新语·流行语大奖",
         "en": "New Words and Buzzwords Awards",
@@ -269,7 +269,7 @@
         "verified": false,
         "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
       },
-      "draftGeneratedAt": "2026-11-21",
+      "draftGeneratedAt": "2026-12-06",
       "approvedForPublication": false
     }
   ]
