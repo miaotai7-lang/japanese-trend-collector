@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:32:08+09:00",
+  "generatedAt": "2026-12-05T13:21:02+09:00",
   "items": [
     {
       "jp": "NISA貧乏",
@@ -165,57 +165,6 @@
         "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
       },
       "draftGeneratedAt": "2026-11-28",
-      "approvedForPublication": false
-    },
-    {
-      "jp": "チャッピー構文",
-      "sources": [
-        "https://www.itmedia.co.jp/mobile/articles/2610/30/news031.html",
-        "https://note.com/50s_lab/n/n81348ca8aa58"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.itmedia.co.jp/mobile/articles/2610/30/news031.html",
-          "date": "2026-10-30",
-          "platform": "hatena_title_trends",
-          "rank": null
-        },
-        {
-          "url": "https://note.com/50s_lab/n/n81348ca8aa58",
-          "date": "2026-09-23",
-          "platform": "blogger:50s_lab",
-          "rank": null
-        }
-      ],
-      "status": "community_signal_needs_independent_meaning_review",
-      "communitySources": [
-        "hatena_title_trends"
-      ],
-      "bloggerSources": [
-        "blogger:50s_lab"
-      ],
-      "bloggerEvidenceCount": 1,
-      "independentEvidenceCount": 2,
-      "communityEvidenceCount": 2,
-      "quality": {
-        "status": "needs_human_review",
-        "reviewPriority": 67,
-        "priorityMeaning": "仅用于安排审核次序，不是词义或翻译准确率",
-        "reasons": [
-          "流行语调查中的候选；网络语义、实际用法与翻译仍需核验"
-        ],
-        "evidenceSources": 2
-      },
-      "kanaSuggestion": "",
-      "translationStatus": "cached_unverified",
-      "translationDraft": {
-        "zh": "Chappy语法",
-        "en": "Chomsky hierarchy",
-        "provider": "MyMemory / machine translation",
-        "verified": false,
-        "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
-      },
-      "draftGeneratedAt": "2026-11-29",
       "approvedForPublication": false
     },
     {
