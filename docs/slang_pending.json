@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:14:43+09:00",
+  "generatedAt": "2026-12-06T12:56:14+09:00",
   "items": [
     {
       "jp": "NISA貧乏",
@@ -39,7 +39,7 @@
         "evidenceSources": 2
       },
       "kanaSuggestion": "",
-      "translationStatus": "draft_unverified",
+      "translationStatus": "cached_unverified",
       "translationDraft": {
         "zh": "NISA穷人",
         "en": "NISA poor",
@@ -205,7 +205,7 @@
         "evidenceSources": 2
       },
       "kanaSuggestion": "",
-      "translationStatus": "draft_unverified",
+      "translationStatus": "cached_unverified",
       "translationDraft": {
         "zh": "兴趣爱好账号",
         "en": "Hobby account",
@@ -261,7 +261,7 @@
         "evidenceSources": 3
       },
       "kanaSuggestion": "",
-      "translationStatus": "draft_unverified",
+      "translationStatus": "cached_unverified",
       "translationDraft": {
         "zh": "新语·流行语大奖",
         "en": "New Words and Buzzwords Awards",
