@@ -145,16 +145,6 @@
           "platform": "mastodon_trends"
         }
       ]
-    },
-    {
-      "jp": "今年の漢字",
-      "evidence": [
-        {
-          "url": "https://ichizo.hatenablog.com/entry/kanji-buzzword-2026",
-          "date": "2026-11-01",
-          "platform": "hatena_title_trends"
-        }
-      ]
     }
   ]
 }
