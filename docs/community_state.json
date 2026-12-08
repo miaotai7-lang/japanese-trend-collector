@@ -125,26 +125,6 @@
           "platform": "hatena_title_trends"
         }
       ]
-    },
-    {
-      "jp": "滅（〇〇すぎて滅）",
-      "evidence": [
-        {
-          "url": "https://mastodon.social/@givers/117546712812568639",
-          "date": "2026-11-02",
-          "platform": "mastodon_trends"
-        }
-      ]
-    },
-    {
-      "jp": "JKラボ",
-      "evidence": [
-        {
-          "url": "https://mastodon.social/@givers/117546712812568639",
-          "date": "2026-11-02",
-          "platform": "mastodon_trends"
-        }
-      ]
     }
   ]
 }
