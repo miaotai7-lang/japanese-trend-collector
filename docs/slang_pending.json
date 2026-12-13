@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:10:56+09:00",
+  "generatedAt": "2026-12-13T11:52:48+09:00",
   "items": [
     {
       "jp": "りくりゅう",
@@ -73,15 +73,10 @@
         "evidenceSources": 1
       },
       "kanaSuggestion": "あつい",
-      "translationStatus": "cached_unverified",
-      "translationDraft": {
-        "zh": "炎热",
-        "en": "Hot",
-        "provider": "MyMemory / machine translation",
-        "verified": false,
-        "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
-      },
-      "draftGeneratedAt": "2026-11-28",
+      "translationStatus": "provider_failed",
+      "translationWarnings": [
+        "未取得有效的 zh-CN, en 机器翻译；候选继续待审核"
+      ],
       "approvedForPublication": false
     },
     {
@@ -107,15 +102,10 @@
         "evidenceSources": 1
       },
       "kanaSuggestion": "しょーとすりーぱー",
-      "translationStatus": "cached_unverified",
-      "translationDraft": {
-        "zh": "短睡眠者",
-        "en": "Short sleeper",
-        "provider": "MyMemory / machine translation",
-        "verified": false,
-        "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
-      },
-      "draftGeneratedAt": "2026-11-28",
+      "translationStatus": "provider_failed",
+      "translationWarnings": [
+        "未取得有效的 zh-CN, en 机器翻译；候选继续待审核"
+      ],
       "approvedForPublication": false
     }
   ]
