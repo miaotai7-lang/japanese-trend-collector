@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T11:28:38+09:00",
+  "generatedAt": "2026-12-15T17:38:56+09:00",
   "items": [
     {
       "jp": "りくりゅう",
@@ -73,7 +73,7 @@
         "evidenceSources": 1
       },
       "kanaSuggestion": "あつい",
-      "translationStatus": "draft_unverified",
+      "translationStatus": "cached_unverified",
       "translationDraft": {
         "zh": "热",
         "en": "Hot",
@@ -107,7 +107,7 @@
         "evidenceSources": 1
       },
       "kanaSuggestion": "しょーとすりーぱー",
-      "translationStatus": "draft_unverified",
+      "translationStatus": "cached_unverified",
       "translationDraft": {
         "zh": "短睡眠者",
         "en": "Short sleeper",
