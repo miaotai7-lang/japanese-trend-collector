@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "feedType": "japanese-internet-slang-only",
-  "generatedAt": "2026-12-16T14:01:28+09:00",
+  "generatedAt": "2026-12-17T05:16:26+09:00",
   "sourceDescription": "仅展示有近期流行语调查或专题出处、并人工编写日中英释义的网络用语；不收录新闻高频词或搜索热点。新增候选暂不自动发布，须核对释义。 自动加入新条目仅限事先审校释义且再次匹配近期正式调查的词；机器翻译仍只存待审核队列。",
   "counts": {
     "words": 16,
@@ -13,7 +13,7 @@
     "bloggerSignals": 3,
     "bloggerCandidateWords": 0,
     "bloggerHeldForCorroboration": 3,
-    "bloggerSourceSucceeded": 6,
+    "bloggerSourceSucceeded": 5,
     "bloggerSourceReadable": 6,
     "communityHeldForCorroboration": 5,
     "communitySourceSucceeded": 4,
@@ -117,7 +117,7 @@
     {
       "name": "知识博主RSS:nihon_5",
       "status": "ok",
-      "articles": 25,
+      "articles": 23,
       "candidateMentions": 0
     },
     {
@@ -140,8 +140,8 @@
     },
     {
       "name": "知识博主RSS:weiden_haus_lab",
-      "status": "ok",
-      "articles": 1,
+      "status": "empty",
+      "articles": 0,
       "candidateMentions": 0
     },
     {
@@ -191,7 +191,7 @@
       "previous7": 0,
       "docCount": 3,
       "trendCount": 3,
-      "score": 148,
+      "score": 146,
       "surveyRank": 1
     },
     {
@@ -227,7 +227,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 2,
-      "score": 144,
+      "score": 142,
       "surveyRank": 2
     },
     {
@@ -263,7 +263,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 2,
-      "score": 140,
+      "score": 138,
       "surveyRank": 3
     },
     {
@@ -293,7 +293,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 134,
+      "score": 132,
       "surveyRank": 30
     },
     {
@@ -335,7 +335,7 @@
       "previous7": 0,
       "docCount": 3,
       "trendCount": 3,
-      "score": 128,
+      "score": 126,
       "surveyRank": 6
     },
     {
@@ -365,7 +365,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 1,
-      "score": 128,
+      "score": 126,
       "surveyRank": 6
     },
     {
@@ -395,7 +395,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 1,
-      "score": 120,
+      "score": 118,
       "surveyRank": 8
     },
     {
@@ -425,7 +425,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 118,
+      "score": 116,
       "surveyRank": null
     },
     {
@@ -455,7 +455,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 118,
+      "score": 116,
       "surveyRank": null
     },
     {
@@ -491,7 +491,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 1,
-      "score": 106,
+      "score": 104,
       "surveyRank": null
     },
     {
@@ -521,7 +521,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 104,
+      "score": 102,
       "surveyRank": null
     },
     {
@@ -551,7 +551,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 104,
+      "score": 102,
       "surveyRank": null
     },
     {
@@ -581,7 +581,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 92,
+      "score": 90,
       "surveyRank": null
     },
     {
@@ -611,7 +611,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 1,
-      "score": 92,
+      "score": 90,
       "surveyRank": null
     },
     {
@@ -647,7 +647,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 2,
-      "score": 92,
+      "score": 90,
       "surveyRank": null
     },
     {
@@ -677,7 +677,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 48,
+      "score": 46,
       "surveyRank": null
     }
   ],
