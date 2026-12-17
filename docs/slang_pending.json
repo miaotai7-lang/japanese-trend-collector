@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:14:48+09:00",
+  "generatedAt": "2026-12-18T02:12:51+09:00",
   "items": [
     {
       "jp": "りくりゅう",
@@ -39,15 +39,15 @@
         "evidenceSources": 2
       },
       "kanaSuggestion": "りくりゅう",
-      "translationStatus": "cached_unverified",
+      "translationStatus": "draft_unverified",
       "translationDraft": {
-        "zh": "里久流",
+        "zh": "流川",
         "en": "Rikuryu",
         "provider": "MyMemory / machine translation",
         "verified": false,
         "warning": "机器翻译未核对网络语义，禁止未经审核直接发布"
       },
-      "draftGeneratedAt": "2026-12-03",
+      "draftGeneratedAt": "2026-12-18",
       "approvedForPublication": false
     },
     {
