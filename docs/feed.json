@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "feedType": "japanese-internet-slang-only",
-  "generatedAt": "2026-12-18T02:12:51+09:00",
+  "generatedAt": "2026-12-18T11:18:10+09:00",
   "sourceDescription": "仅展示有近期流行语调查或专题出处、并人工编写日中英释义的网络用语；不收录新闻高频词或搜索热点。新增候选暂不自动发布，须核对释义。 自动加入新条目仅限事先审校释义且再次匹配近期正式调查的词；机器翻译仍只存待审核队列。",
   "counts": {
     "words": 16,
@@ -30,6 +30,11 @@
       "name": "流行语调查页面读取",
       "status": "fetched",
       "articles": 10
+    },
+    {
+      "name": "调查排名解析",
+      "status": "no_matches",
+      "detail": "https://shibuya-trendresearch.jp/monthlytrendsurvey/4770/"
     },
     {
       "name": "调查排名解析",
@@ -65,11 +70,6 @@
       "name": "调查排名解析",
       "status": "no_matches",
       "detail": "https://shibuya-trendresearch.jp/monthlytrendsurvey/4374/"
-    },
-    {
-      "name": "调查排名解析",
-      "status": "no_matches",
-      "detail": "https://shibuya-trendresearch.jp/monthlytrendsurvey/4351/"
     },
     {
       "name": "有效流行语调查解析",
