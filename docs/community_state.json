@@ -2,6 +2,46 @@
   "schemaVersion": 1,
   "items": [
     {
+      "jp": "今年の新語2026",
+      "evidence": [
+        {
+          "url": "https://fedibird.com/@yuril/117834564155913580",
+          "date": "2026-12-23",
+          "platform": "mastodon_nihongo"
+        }
+      ]
+    },
+    {
+      "jp": "シンギュラリティ",
+      "evidence": [
+        {
+          "url": "https://fedibird.com/@yuril/117834564155913580",
+          "date": "2026-12-23",
+          "platform": "mastodon_nihongo"
+        }
+      ]
+    },
+    {
+      "jp": "ギュられる",
+      "evidence": [
+        {
+          "url": "https://fedibird.com/@yuril/117834564155913580",
+          "date": "2026-12-23",
+          "platform": "mastodon_nihongo"
+        }
+      ]
+    },
+    {
+      "jp": "ギュられた",
+      "evidence": [
+        {
+          "url": "https://fedibird.com/@yuril/117834564155913580",
+          "date": "2026-12-23",
+          "platform": "mastodon_nihongo"
+        }
+      ]
+    },
+    {
       "jp": "新語・流行語大賞",
       "evidence": [
         {
