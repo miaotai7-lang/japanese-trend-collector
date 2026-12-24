@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "feedType": "japanese-internet-slang-only",
-  "generatedAt": "2026-12-24T02:54:01+09:00",
+  "generatedAt": "2026-12-24T12:14:45+09:00",
   "sourceDescription": "仅展示有近期流行语调查或专题出处、并人工编写日中英释义的网络用语；不收录新闻高频词或搜索热点。新增候选暂不自动发布，须核对释义。 自动加入新条目仅限事先审校释义且再次匹配近期正式调查的词；机器翻译仍只存待审核队列。",
   "counts": {
     "words": 16,
@@ -9,13 +9,13 @@
     "pendingReview": 3,
     "sourceSucceeded": 1,
     "communityCandidateWords": 1,
-    "communitySignals": 9,
+    "communitySignals": 10,
     "bloggerSignals": 0,
     "bloggerCandidateWords": 0,
     "bloggerHeldForCorroboration": 0,
     "bloggerSourceSucceeded": 5,
     "bloggerSourceReadable": 6,
-    "communityHeldForCorroboration": 8,
+    "communityHeldForCorroboration": 9,
     "communitySourceSucceeded": 4,
     "communitySourceReadable": 6,
     "autoPublishedReviewed": 2,
@@ -93,8 +93,8 @@
     {
       "name": "社区RSS:hatena_title_trends",
       "status": "ok",
-      "articles": 7,
-      "candidateMentions": 0
+      "articles": 8,
+      "candidateMentions": 1
     },
     {
       "name": "社区RSS:mastodon_slang",
@@ -112,7 +112,7 @@
       "name": "社区RSS:mastodon_nihongo",
       "status": "ok",
       "articles": 20,
-      "candidateMentions": 4
+      "candidateMentions": 0
     },
     {
       "name": "知识博主RSS:nihon_5",

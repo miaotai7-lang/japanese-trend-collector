@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "jp": "世代図鑑（生まれ年と流行語）",
+      "evidence": [
+        {
+          "url": "https://worldwidetraveler.hateblo.jp/entry/sedai-zukan",
+          "date": "2026-12-24",
+          "platform": "hatena_title_trends"
+        }
+      ]
+    },
+    {
       "jp": "今年の新語2026",
       "evidence": [
         {
