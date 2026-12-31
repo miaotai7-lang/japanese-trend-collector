@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:42:07+09:00",
+  "generatedAt": "2027-01-01T03:43:42+09:00",
   "items": [
     {
       "jp": "りくりゅう",
@@ -31,7 +31,7 @@
       "communityEvidenceCount": 2,
       "quality": {
         "status": "needs_human_review",
-        "reviewPriority": 80,
+        "reviewPriority": 67,
         "priorityMeaning": "仅用于安排审核次序，不是词义或翻译准确率",
         "reasons": [
           "流行语调查中的候选；网络语义、实际用法与翻译仍需核验"
@@ -65,7 +65,7 @@
       "status": "needs_human_definition_and_bilingual_review",
       "quality": {
         "status": "needs_human_review",
-        "reviewPriority": 67,
+        "reviewPriority": 55,
         "priorityMeaning": "仅用于安排审核次序，不是词义或翻译准确率",
         "reasons": [
           "流行语调查中的候选；网络语义、实际用法与翻译仍需核验"
@@ -99,7 +99,7 @@
       "status": "needs_human_definition_and_bilingual_review",
       "quality": {
         "status": "needs_human_review",
-        "reviewPriority": 67,
+        "reviewPriority": 55,
         "priorityMeaning": "仅用于安排审核次序，不是词义或翻译准确率",
         "reasons": [
           "流行语调查中的候选；网络语义、实际用法与翻译仍需核验"
