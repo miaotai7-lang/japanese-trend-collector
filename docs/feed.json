@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "feedType": "japanese-internet-slang-only",
-  "generatedAt": "2027-01-01T12:48:07+09:00",
+  "generatedAt": "2027-01-02T03:51:29+09:00",
   "sourceDescription": "仅展示有近期流行语调查或专题出处、并人工编写日中英释义的网络用语；不收录新闻高频词或搜索热点。新增候选暂不自动发布，须核对释义。 自动加入新条目仅限事先审校释义且再次匹配近期正式调查的词；机器翻译仍只存待审核队列。",
   "counts": {
     "words": 16,
@@ -16,8 +16,8 @@
     "bloggerSourceSucceeded": 5,
     "bloggerSourceReadable": 6,
     "communityHeldForCorroboration": 6,
-    "communitySourceSucceeded": 4,
-    "communitySourceReadable": 6,
+    "communitySourceSucceeded": 3,
+    "communitySourceReadable": 5,
     "autoPublishedReviewed": 2,
     "reviewedCatalog": 14,
     "verifiedChangedThisRun": false,
@@ -86,8 +86,8 @@
     },
     {
       "name": "社区RSS:hatena_title_slang",
-      "status": "ok",
-      "articles": 1,
+      "status": "empty",
+      "articles": 0,
       "candidateMentions": 0
     },
     {
@@ -98,9 +98,8 @@
     },
     {
       "name": "社区RSS:mastodon_slang",
-      "status": "empty",
-      "articles": 0,
-      "candidateMentions": 0
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
     },
     {
       "name": "社区RSS:mastodon_trends",
@@ -117,7 +116,7 @@
     {
       "name": "知识博主RSS:nihon_5",
       "status": "ok",
-      "articles": 15,
+      "articles": 13,
       "candidateMentions": 0
     },
     {
@@ -135,7 +134,7 @@
     {
       "name": "知识博主RSS:hokeminomura",
       "status": "ok",
-      "articles": 4,
+      "articles": 1,
       "candidateMentions": 0
     },
     {
@@ -191,7 +190,7 @@
       "previous7": 0,
       "docCount": 3,
       "trendCount": 3,
-      "score": 116,
+      "score": 114,
       "surveyRank": 1
     },
     {
@@ -227,7 +226,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 2,
-      "score": 112,
+      "score": 110,
       "surveyRank": 2
     },
     {
@@ -263,7 +262,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 2,
-      "score": 108,
+      "score": 106,
       "surveyRank": 3
     },
     {
@@ -293,7 +292,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 102,
+      "score": 100,
       "surveyRank": 30
     },
     {
@@ -335,7 +334,7 @@
       "previous7": 0,
       "docCount": 3,
       "trendCount": 3,
-      "score": 96,
+      "score": 94,
       "surveyRank": 6
     },
     {
@@ -365,7 +364,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 1,
-      "score": 96,
+      "score": 94,
       "surveyRank": 6
     },
     {
@@ -395,7 +394,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 1,
-      "score": 88,
+      "score": 86,
       "surveyRank": 8
     },
     {
@@ -425,7 +424,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 86,
+      "score": 84,
       "surveyRank": null
     },
     {
@@ -455,7 +454,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 86,
+      "score": 84,
       "surveyRank": null
     },
     {
@@ -491,7 +490,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 1,
-      "score": 74,
+      "score": 72,
       "surveyRank": null
     },
     {
@@ -521,7 +520,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 72,
+      "score": 70,
       "surveyRank": null
     },
     {
@@ -551,7 +550,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 72,
+      "score": 70,
       "surveyRank": null
     },
     {
@@ -581,7 +580,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 60,
+      "score": 58,
       "surveyRank": null
     },
     {
@@ -611,7 +610,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 1,
-      "score": 60,
+      "score": 58,
       "surveyRank": null
     },
     {
@@ -647,7 +646,7 @@
       "previous7": 0,
       "docCount": 2,
       "trendCount": 2,
-      "score": 60,
+      "score": 58,
       "surveyRank": null
     },
     {
@@ -677,7 +676,7 @@
       "previous7": 0,
       "docCount": 1,
       "trendCount": 0,
-      "score": 16,
+      "score": 14,
       "surveyRank": null
     }
   ],
