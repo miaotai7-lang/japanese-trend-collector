@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:51:29+09:00",
+  "generatedAt": "2027-01-02T12:28:57+09:00",
   "items": [
     {
       "jp": "りくりゅう",
@@ -39,7 +39,7 @@
         "evidenceSources": 2
       },
       "kanaSuggestion": "りくりゅう",
-      "translationStatus": "draft_unverified",
+      "translationStatus": "cached_unverified",
       "translationDraft": {
         "zh": "流川",
         "en": "Rikuryu",

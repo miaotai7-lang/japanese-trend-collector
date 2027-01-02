@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "feedType": "japanese-internet-slang-only",
-  "generatedAt": "2027-01-02T03:51:29+09:00",
+  "generatedAt": "2027-01-02T12:28:57+09:00",
   "sourceDescription": "仅展示有近期流行语调查或专题出处、并人工编写日中英释义的网络用语；不收录新闻高频词或搜索热点。新增候选暂不自动发布，须核对释义。 自动加入新条目仅限事先审校释义且再次匹配近期正式调查的词；机器翻译仍只存待审核队列。",
   "counts": {
     "words": 16,
@@ -17,7 +17,7 @@
     "bloggerSourceReadable": 6,
     "communityHeldForCorroboration": 6,
     "communitySourceSucceeded": 3,
-    "communitySourceReadable": 5,
+    "communitySourceReadable": 6,
     "autoPublishedReviewed": 2,
     "reviewedCatalog": 14,
     "verifiedChangedThisRun": false,
@@ -98,8 +98,9 @@
     },
     {
       "name": "社区RSS:mastodon_slang",
-      "status": "error",
-      "detail": "TimeoutError: The read operation timed out"
+      "status": "empty",
+      "articles": 0,
+      "candidateMentions": 0
     },
     {
       "name": "社区RSS:mastodon_trends",
